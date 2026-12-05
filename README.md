@@ -37,7 +37,12 @@ python3 -m http.server 4173
 
 Then open http://localhost:4173.
 
-## 3. Put it online (free)
+## 3. Live site
+
+**https://uthpalasam7.github.io/dulshan-marasinghe/** (GitHub Pages, from the `main` branch).
+To update it, commit and push to `main`; GitHub republishes in about a minute.
+
+## Other free hosts
 
 - **Netlify Drop:** go to https://app.netlify.com/drop and drag this whole folder in. You get a live link in seconds.
 - **GitHub Pages:** push the folder to a repository, then under Settings → Pages choose the main branch.
